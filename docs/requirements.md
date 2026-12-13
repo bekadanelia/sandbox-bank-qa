@@ -1,10 +1,7 @@
 # Business rules of Sandbox Bank
 
-These are the rules the test suite verifies. Every automated test names the rules it covers with
-`@Requirement("ID")`, and `RequirementsTraceabilityTest` fails the build when a rule has no test
-or a test names a rule that is not listed here.
-
-The current rule to test mapping is in [traceability.md](traceability.md).
+These are the rules of the bank. The automated tests cover the ones with the most risk:
+money movement, conversion, validation, access and the ledger.
 
 ## Customers and authentication
 

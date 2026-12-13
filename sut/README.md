@@ -39,7 +39,7 @@ Then open http://localhost:8080 and sign in as `demo@sandbox.bank` with the pass
 | `JWT_TTL_SECONDS` | 1800 | Lifetime of a token |
 | `SEED_DEMO_CUSTOMER` | true | Create the demo customer on first start |
 | `LOG_REQUESTS` | true | One JSON log line per request |
-| `SANDBOX_FAULTS` | empty | Seeded defects to switch on, see `src/faults.js` |
+| `SANDBOX_FAULTS` | empty | Bug flags to switch on, see `src/faults.js` |
 
 ## How money moves
 
