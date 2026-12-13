@@ -82,7 +82,8 @@ export async function executeTransfer({ kind, customerId, idempotencyKey, source
       [accountIds],
     );
     if (faults.has('NO_ROW_LOCK')) {
-      await sleep(150); // widen the race window so the seeded defect shows up reliably
+      // Simulates a slow step between reading and saving the balance, so the race shows up every time.
+      await sleep(500);
     }
     const accounts = new Map(locked.map((row) => [row.id, { ...row, balance: numericToMinor(row.balance) }]));
 
