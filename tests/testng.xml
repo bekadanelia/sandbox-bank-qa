@@ -1,0 +1,27 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+    The blocks run one after another, top to bottom. Inside a block, test classes run in parallel.
+    SQL checks run last, so they also check every row the earlier tests created.
+-->
+<suite name="Sandbox Bank" verbose="1">
+    <test name="API" parallel="classes" thread-count="4">
+        <packages>
+            <package name="io.github.bekadanelia.sandboxbank.tests.api"/>
+        </packages>
+    </test>
+    <test name="Concurrency">
+        <classes>
+            <class name="io.github.bekadanelia.sandboxbank.tests.concurrency.DoubleConversionTest"/>
+        </classes>
+    </test>
+    <test name="UI" parallel="classes" thread-count="3">
+        <packages>
+            <package name="io.github.bekadanelia.sandboxbank.tests.ui"/>
+        </packages>
+    </test>
+    <test name="SQL">
+        <packages>
+            <package name="io.github.bekadanelia.sandboxbank.tests.sql"/>
+        </packages>
+    </test>
+</suite>
