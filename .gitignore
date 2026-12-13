@@ -1,11 +1,18 @@
-# Maven
-tests/target/
+# Local settings with passwords
+.env
 
-# Allure report generator installed by "mvn allure:serve"
-tests/.allure/
+# Maven and Allure
+tests/target/
+allure-results/
+allure-report/
 
 # Node
-sut/node_modules/
+node_modules/
+
+# Playwright
+playwright/test-results/
+playwright/playwright-report/
+playwright/blob-report/
 
 # IDE and OS
 .idea/
@@ -13,3 +20,5 @@ sut/node_modules/
 .vscode/
 .DS_Store
 Thumbs.db
+# Allure command line downloaded by allure-maven
+tests/.allure/
