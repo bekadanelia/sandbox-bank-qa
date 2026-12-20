@@ -27,7 +27,7 @@
         <postgresql.version>42.7.7</postgresql.version>
         <assertj.version>3.27.3</assertj.version>
         <allure.version>2.35.3</allure.version>
-        <aspectj.version>1.9.24</aspectj.version>
+        <aspectj.version>1.9.27</aspectj.version>
         <slf4j.version>2.0.17</slf4j.version>
     </properties>
 
